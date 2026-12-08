@@ -1,5 +1,13 @@
 # Daily Briefing
 
+## Contents
+
+- [How to use it](#how-to-use-it)
+- [What's in each day's briefing](#whats-in-each-days-briefing)
+  - [Pre-Market Investment Briefing — weekdays, ~6:00am PT](#pre-market-investment-briefing--weekdays-600am-pt)
+  - [Daily News Roundup — daily, ~7:20am PT](#daily-news-roundup--daily-720am-pt)
+- [Cadence](#cadence)
+
 A daily morning briefing, published here every morning: a pre-market
 investment briefing on weekdays and a daily news roundup every day.
 Each day's briefing is a single self-contained Markdown file, with sources
