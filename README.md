@@ -47,8 +47,9 @@ morning from the sources below. For information only, not investment advice.
 - New York Times: 4–6 top stories (skipping anything the WSJ section
   already covered)
 - Morning Brew and TLDR Tech: the top stories from each day's edition
-- AI & Product — deeper reads (only when new): Import AI, Lenny's
-  Newsletter, The Pragmatic Engineer, Latent Space, Stratechery
+- AI & product deep reads (only when new), each source its own
+  section: Import AI, Lenny's Newsletter, The Pragmatic Engineer,
+  Latent Space, Stratechery
 
 ## Cadence
 
