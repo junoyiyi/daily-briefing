@@ -59,6 +59,3 @@ morning from the sources below. For information only, not investment advice.
 
 - Weekdays: both briefings, merged into one file, pushed by ~8:30am PT.
 - Weekends: Daily News Roundup only.
-- The same content is also emailed daily (~8:20am PT). Email delivery is
-  currently paused while the Gmail connection is down, so the repo is the
-  up-to-date copy for now.
