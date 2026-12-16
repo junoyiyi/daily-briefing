@@ -32,13 +32,17 @@ morning from the sources below. For information only, not investment advice.
 
 - Market snapshot: S&P 500 / Nasdaq / Dow futures, how Asia and Europe
   traded overnight, and the macro headlines driving sentiment
+- Interest rates: Fed news, rate expectations, and what they mean for
+  markets and borrowing costs
+- Jobs data: employment releases and hiring news, and what they imply
+  for the Fed's rate path
 - Tech: XLK and semiconductors, Mag 7 premarket moves, AI and
   semiconductor news
 - Biggest S&P 500 movers, with the catalyst for each
 - A rotating non-tech sector spotlight (healthcare, energy, financials,
   industrials, consumer, utilities, materials, real estate) — what the
   companies do and what's driving the sector
-- Bonds: Treasury yields and Fed rate expectations
+- Bonds: Treasury yields and bond fund moves
 - Funds/ETFs and the day's economic calendar
 
 ### Daily News Roundup — daily, ~7:20am PT
